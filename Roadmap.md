@@ -1,20 +1,20 @@
 # Viernes 26
-### 18:00 a 24:00 - 6 horas
+### 18:00 a 00:00 - 6 horas
 
 18:00 - Se anuncia el tema
 
 18:00 a 20:00 -  Map & Sketch
 
-21:00 a 24:00 - Decide & Storyboard
+21:00 a 00:00 - Decide & Storyboard
 
-24:00... Prototype
+00:00... Prototype
 
 # Sábado 27
-### 9:00 - 24:00 - 15 horas
+### 9:00 - 00:00 - 15 horas
 
-9:00 a 24:00 - Prototype & Test
+9:00 a 00:00 - Prototype & Test
 
-24:00... Prototype
+00:00... Prototype
 
 # Domingo 28
 ### 9:00 - 15:00 - 6 horas
